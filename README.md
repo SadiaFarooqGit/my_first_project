@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # event_management_app
 
 A new Flutter project.
@@ -14,3 +15,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# my_first_project
+this is my first project.
+>>>>>>> 6371edc620f3b8063af51a520ce050e90d603081
